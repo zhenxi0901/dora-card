@@ -1,0 +1,178 @@
+{
+  "repository": "zhenxi0901/portfolio",
+  "workflow": "deploy.yml",
+  "branch": "main",
+  "job": "deploy",
+  "event": "workflow_run",
+  "generated": "2026-12-12T09:41:03.921Z",
+  "windowDays": 30,
+  "deploys": 40,
+  "failed": 0,
+  "deploysPerWeek": 9.333333333333332,
+  "leadTimeHours": {
+    "median": 0.17083333333333334,
+    "commits": 73
+  },
+  "changeFailureRate": 0,
+  "timeToRestoreHours": {
+    "median": null,
+    "count": 0
+  },
+  "perDay": [
+    {
+      "day": "2026-11-12",
+      "deploys": 5,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-13",
+      "deploys": 8,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-14",
+      "deploys": 10,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-15",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-16",
+      "deploys": 6,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-17",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-18",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-19",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-20",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-21",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-22",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-23",
+      "deploys": 7,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-24",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-25",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-26",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-27",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-28",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-29",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-11-30",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-01",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-02",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-03",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-04",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-05",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-06",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-07",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-08",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-09",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-10",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-11",
+      "deploys": 0,
+      "failed": 0
+    },
+    {
+      "day": "2026-12-12",
+      "deploys": 4,
+      "failed": 0
+    }
+  ]
+}
